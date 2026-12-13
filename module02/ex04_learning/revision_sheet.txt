@@ -1,0 +1,18 @@
+FRACTIONS
+
+WHAT IS A FRACTION?
+A fraction shows some equal parts of a whole.
+- The bottom number tells how many equal parts the whole is split into.
+- The top number tells how many parts we have.
+
+AN EVERYDAY EXAMPLE
+Imagine one pizza cut into 4 equal slices. If you eat 3 slices, you ate 3/4 of the pizza.
+
+To compare fractions with different bottom numbers, change them into equal-sized parts. For example:
+2/3 = 10/15 and 3/5 = 9/15, so 2/3 is bigger.
+
+REMEMBER
+- The parts must be equal in size.
+- A bigger bottom number means smaller pieces when the whole stays the same.
+- When you change the bottom number, multiply the top and bottom by the same number.
+- 2/4 and 1/2 are equal amounts.
